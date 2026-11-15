@@ -13,7 +13,7 @@
 :- use_module(library(read)).
 :- use_module(library(terms_vars)).
 :- include(rahft(rahft_config_auto)). % (has_ciao_ppl, has_ciao_yices)
-:- if(defined(has_ciao_ppl)).
+:- if(has_ciao_ppl).
 :- use_module(library(ppl)).
 :- else.
 :- use_module(rahft(ppl_stub)).
